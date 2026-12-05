@@ -1,0 +1,176 @@
+{
+    "schemaVersion": 1,
+    "games": [
+        {
+            "id": "resident-evil-2",
+            "name": "Resident Evil 2 Remake",
+            "date": "2019-01-25",
+            "executables": [ "re2.exe" ],
+            "supported": true,
+            "running": "00:00:00",
+            "boxart": "RE2_Remake.jpg"
+        },
+        {
+            "id": "resident-evil-3",
+            "name": "Resident Evil 3 Remake",
+            "date": "2020-04-03",
+            "executables": [ "re3.exe" ],
+            "supported": true,
+            "running": "00:00:00",
+            "boxart": "RE3_Remake.jpg"
+        },
+        {
+            "id": "resident-evil-4",
+            "name": "Resident Evil 4 Remake",
+            "date": "2023-03-24",
+            "executables": [ "re4.exe" ],
+            "supported": true,
+            "running": "00:00:00",
+            "boxart": "RE4_Remake.jpg"
+        },
+        {
+            "id": "resident-evil-7",
+            "name": "Resident Evil 7 biohazard",
+            "date": "2017-01-24",
+            "executables": [ "re7.exe" ],
+            "supported": true,
+            "running": "00:00:00",
+            "boxart": "RE7.jpg"
+        },
+        {
+            "id": "resident-evil-village",
+            "name": "Resident Evil Village",
+            "date": "2021-05-07",
+            "executables": [ "re8.exe" ],
+            "supported": true,
+            "running": "00:00:00",
+            "boxart": "RE8_Village.jpg"
+        },
+        {
+            "id": "resident-evil-requiem",
+            "name": "Resident Evil Requiem",
+            "date": "2026-02-27",
+            "executables": [ "re9.exe" ],
+            "supported": true,
+            "running": "00:00:00",
+            "boxart": "RE9_Requiem.jpg"
+        },
+        {
+            "id": "devil-may-cry-5",
+            "name": "Devil May Cry 5",
+            "date": "2019-03-08",
+            "executables": [ "DevilMayCry5.exe" ],
+            "supported": true,
+            "running": "00:00:00",
+            "boxart": "Devil_May_Cry_5.jpg"
+        },
+        {
+            "id": "street-fighter-6",
+            "name": "Street Fighter 6",
+            "date": "2023-06-02",
+            "executables": [ "StreetFighter6.exe" ],
+            "supported": true,
+            "running": "00:00:00",
+            "boxart": "street-fighter-6.jpg"
+        },
+        {
+            "id": "monster-hunter-rise",
+            "name": "Monster Hunter Rise",
+            "date": "2022-01-12",
+            "executables": [ "MonsterHunterRise.exe" ],
+            "supported": true,
+            "running": "00:00:00",
+            "boxart": "monster-hunter-rise.jpg"
+        },
+        {
+            "id": "monster-hunter-wilds",
+            "name": "Monster Hunter Wilds",
+            "date": "2025-02-28",
+            "executables": [ "MonsterHunterWilds.exe" ],
+            "supported": true,
+            "running": "00:00:00",
+            "boxart": "monster-hunter-wilds.jpg"
+        },
+        {
+            "id": "monster-hunter-stories-3",
+            "name": "Monster Hunter Stories 3",
+            "date": "2026-03-13",
+            "executables": [ "MonsterHunterStories3.exe" ],
+            "supported": true,
+            "running": "00:00:00",
+            "boxart": "monster-hunter-stories-3.jpg"
+        },
+        {
+            "id": "dragons-dogma-2",
+            "name": "Dragon's Dogma 2",
+            "date": "2024-03-22",
+            "executables": [ "DD2.exe" ],
+            "supported": true,
+            "running": "00:00:00",
+            "boxart": "Dragon's_Dogma_2.jpg"
+        },
+        {
+            "id": "dead-rising-deluxe-remaster",
+            "name": "Dead Rising Deluxe Remaster",
+            "date": "2024-09-19",
+            "executables": [ "DeadRising.exe" ],
+            "supported": true,
+            "running": "00:00:00",
+            "boxart": "dead-rising-deluxe-remaster.jpg"
+        },
+        {
+            "id": "ghosts-n-goblins-resurrection",
+            "name": "Ghosts 'n Goblins Resurrection",
+            "date": "2021-05-31",
+            "executables": [ "GnG.exe" ],
+            "supported": true,
+            "running": "00:00:00",
+            "boxart": "ghosts-n-goblins-resurrection.jpg"
+        },
+        {
+            "id": "apollo-justice-trilogy",
+            "name": "Apollo Justice: Ace Attorney Trilogy",
+            "date": "2024-01-24",
+            "executables": [ "ApolloJustice.exe" ],
+            "supported": true,
+            "running": "00:00:00",
+            "boxart": "apollo-justice-trilogy.jpg"
+        },
+        {
+            "id": "kunitsu-gami",
+            "name": "Kunitsu-Gami: Path of the Goddess",
+            "date": "2024-07-19",
+            "executables": [ "KunitsuGami.exe" ],
+            "supported": true,
+            "running": "00:00:00",
+            "boxart": "kunitsu-gami.jpg"
+        },
+        {
+            "id": "onimusha-way-of-the-sword",
+            "name": "Onimusha: Way of the Sword",
+            "date": "2026-09-04",
+            "executables": [ "OnimushaWayOfTheSword.exe" ],
+            "supported": true,
+            "running": "00:00:00",
+            "boxart": "onimusha-way-of-the-sword.jpg"
+        },
+        {
+            "id": "onimusha-2",
+            "name": "Onimusha 2: Samurai's Destiny",
+            "date": "2025-05-22",
+            "executables": [ "Onimusha2.exe" ],
+            "supported": true,
+            "running": "00:00:00",
+            "boxart": "onimusha-2.jpg"
+        },
+        {
+            "id": "mega-man-star-force",
+            "name": "Mega Man Star Force Legacy Collection",
+            "date": "2026-03-27",
+            "executables": [ "MegaManStarForce.exe" ],
+            "supported": true,
+            "running": "00:00:00",
+            "boxart": "mega-man-star-force.jpg"
+        }
+    ]
+}
