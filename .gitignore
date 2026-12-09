@@ -361,3 +361,8 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Project assets are tracked; game-specific artwork is local-only.
+!Assets/
+!Assets/**
+Assets/Games/
